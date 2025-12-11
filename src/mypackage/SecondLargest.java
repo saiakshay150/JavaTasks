@@ -29,7 +29,7 @@ public class SecondLargest {
         System.out.println("Sorted array: " + Arrays.toString(arr));
 
         // show second largest
-        System.out.println("Second largest = " + arr[arr.length - 2]);
+        System.out.println("Second largest number = " + arr[arr.length - 2]);
 
         sc.close();
     }
